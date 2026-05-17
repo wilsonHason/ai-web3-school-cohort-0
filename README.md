@@ -37,7 +37,7 @@ This repository is intended to be public by default. Do not commit:
 
 - Local repository: initialized in this workspace
 - GitHub CLI: installed, pending `gh auth login`
-- Remote GitHub repository: pending GitHub login and creation
+- Remote GitHub repository: https://github.com/wilsonHason/ai-web3-school-cohort-0
 - Confirmed repo name: `ai-web3-school-cohort-0`
 - Confirmed visibility: public
 - Reminder preference: morning and evening, set in this thread at 09:00 and 21:00
